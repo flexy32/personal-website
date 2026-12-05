@@ -1,5 +1,5 @@
 /* ---------------------------------------------------------
-   Gaurav Bhattrai — portfolio interactions
+   Gaurav Bhattarai — portfolio interactions
    --------------------------------------------------------- */
 
 (function () {

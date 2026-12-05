@@ -1,4 +1,4 @@
-# Gaurav Bhattrai — Personal Portfolio
+# Gaurav Bhattarai — Personal Portfolio
 
 A small, dependency-free portfolio built with plain HTML, CSS and JavaScript.
 
