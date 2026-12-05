@@ -10,7 +10,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 
   <script>
@@ -18,10 +18,10 @@
     (function () {
       try {
         var saved = localStorage.getItem("theme");
-        var theme = saved || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+        var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
         document.documentElement.dataset.theme = theme;
       } catch (e) {
-        document.documentElement.dataset.theme = "dark";
+        document.documentElement.dataset.theme = "light";
       }
     })();
   </script>
@@ -31,7 +31,11 @@
   </noscript>
 </head>
 <body>
-  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="bg-atmosphere" aria-hidden="true">
+    <span class="bg-orb bg-orb-a"></span>
+    <span class="bg-orb bg-orb-b"></span>
+    <span class="bg-grain"></span>
+  </div>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" id="site-header">
@@ -69,52 +73,36 @@
   <main id="main">
     <!-- Hero -->
     <section class="hero" id="top">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow" data-reveal>Namaste, I'm</p>
-          <h1 data-reveal>Gaurav <span class="grad">Bhattarai</span></h1>
+      <div class="container">
+        <div class="hero-inner">
+          <p class="eyebrow" data-reveal>Designer &amp; Student — Kathmandu University</p>
+          <h1 data-reveal>Gaurav<br><span class="grad">Bhattarai</span></h1>
           <p class="lede" data-reveal>
-            A first-year BTech student at Kathmandu University and a freelance graphic designer.
-            I spend my time between design work, C programming, and figuring out how AI will change the way we create.
+            A first-year BTech student and freelance graphic designer, building a practice where
+            thoughtful visuals meet careful engineering.
           </p>
           <div class="hero-actions" data-reveal>
             <a class="btn btn-primary" href="#contact">
               Get in touch
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14M13 6l6 6-6 6"></path>
               </svg>
             </a>
-            <a class="btn btn-ghost" href="#semester">What I'm learning</a>
+            <a class="btn btn-ghost" href="#about">About me</a>
           </div>
-        </div>
 
-        <div class="hero-visual" data-reveal>
-          <div class="profile-card">
-            <div class="profile-inner">
-              <div class="profile-top">
-                <span class="profile-label">Portfolio · 2026</span>
-                <span class="status"><span class="status-dot" aria-hidden="true"></span>Open to freelance</span>
-              </div>
-
-              <p class="profile-monogram" aria-hidden="true">GB</p>
-
-              <div class="profile-id">
-                <strong>Gaurav Bhattarai</strong>
-                <span>Student · Graphic designer</span>
-              </div>
-
-              <div class="chip-row" aria-label="Quick interests">
-                <span class="chip">UI/UX</span>
-                <span class="chip">GenAI</span>
-                <span class="chip">Design</span>
-                <span class="chip">Sports</span>
-              </div>
-
-              <ul class="profile-facts">
-                <li><span>Studying</span><strong>BTech, Kathmandu University</strong></li>
-                <li><span>Semester</span><strong>First semester</strong></li>
-                <li><span>Based in</span><strong>Nepal</strong></li>
-              </ul>
+          <div class="hero-meta" data-reveal>
+            <div class="meta-item">
+              <span class="meta-label">Availability</span>
+              <span class="meta-value"><span class="status-dot" aria-hidden="true"></span>Open to freelance</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Based in</span>
+              <span class="meta-value">Nepal</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Focus</span>
+              <span class="meta-value">UI/UX · GenAI · Visual design</span>
             </div>
           </div>
         </div>
@@ -123,56 +111,60 @@
 
     <!-- About -->
     <section class="section" id="about">
-      <div class="container about-grid">
-        <div class="about-copy" data-reveal>
-          <p class="kicker">About</p>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="kicker"><span class="kicker-num">01 /</span> About</p>
           <h2>A designer's eye,<br>an engineer's curiosity.</h2>
-          <p>
-            I'm Gaurav, a BTech student at Kathmandu University with a soft spot for clean visuals
-            and good ideas. I started out in design, and I now work as a freelance graphic designer
-            for a consultancy, helping turn rough ideas into clear, usable visuals.
-          </p>
-          <p>
-            Right now my days are split between client work and the fundamentals of computer science.
-            I'm drawn to generative AI and UI/UX because they sit right where design and technology
-            meet, and that's the space I want to build a career in.
-          </p>
-          <p>
-            When I'm not studying or designing, you'll probably find me following sports or
-            experimenting with a new tool.
-          </p>
         </div>
+        <div class="about-grid">
+          <div class="about-copy" data-reveal>
+            <p>
+              I'm Gaurav, a BTech student at Kathmandu University with a soft spot for clean visuals
+              and good ideas. I started out in design, and I now work as a freelance graphic designer
+              for a consultancy, helping turn rough ideas into clear, usable visuals.
+            </p>
+            <p>
+              Right now my days are split between client work and the fundamentals of computer science.
+              I'm drawn to generative AI and UI/UX because they sit right where design and technology
+              meet, and that's the space I want to build a career in.
+            </p>
+            <p>
+              When I'm not studying or designing, you'll probably find me following sports or
+              experimenting with a new tool.
+            </p>
+          </div>
 
-        <aside class="facts" aria-label="Quick facts" data-reveal>
-          <div class="fact">
-            <span class="fact-label">Studying</span>
-            <span class="fact-value">BTech, Kathmandu University</span>
-          </div>
-          <div class="fact">
-            <span class="fact-label">Year</span>
-            <span class="fact-value">First year, first semester</span>
-          </div>
-          <div class="fact">
-            <span class="fact-label">Work</span>
-            <span class="fact-value">Freelance graphic designer</span>
-          </div>
-          <div class="fact">
-            <span class="fact-label">Focus</span>
-            <span class="fact-value">UI/UX · Generative AI · Visual design</span>
-          </div>
-          <div class="fact">
-            <span class="fact-label">Based in</span>
-            <span class="fact-value">Nepal</span>
-          </div>
-        </aside>
+          <aside class="facts" aria-label="Quick facts" data-reveal>
+            <div class="fact">
+              <span class="fact-label">Studying</span>
+              <span class="fact-value">BTech, Kathmandu University</span>
+            </div>
+            <div class="fact">
+              <span class="fact-label">Year</span>
+              <span class="fact-value">First year, first semester</span>
+            </div>
+            <div class="fact">
+              <span class="fact-label">Work</span>
+              <span class="fact-value">Freelance graphic designer</span>
+            </div>
+            <div class="fact">
+              <span class="fact-label">Focus</span>
+              <span class="fact-value">UI/UX · Generative AI · Visual design</span>
+            </div>
+            <div class="fact">
+              <span class="fact-label">Based in</span>
+              <span class="fact-value">Nepal</span>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
 
     <!-- Education -->
-    <section class="section" id="education">
+    <section class="section section-soft" id="education">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="kicker">Education</p>
+          <p class="kicker"><span class="kicker-num">02 /</span> Education</p>
           <h2>The road so far</h2>
           <p>Grades, milestones, and what comes next.</p>
         </div>
@@ -222,7 +214,7 @@
     <section class="section" id="interests">
       <div class="container">
         <div class="section-head" data-reveal>
-          <p class="kicker">What I'm into</p>
+          <p class="kicker"><span class="kicker-num">03 /</span> Interests</p>
           <h2>Design, sport, and things that think</h2>
           <p>Four threads that keep pulling me back.</p>
         </div>
@@ -276,11 +268,11 @@
     </section>
 
     <!-- First semester -->
-    <section class="section section-panel" id="semester">
+    <section class="section section-soft" id="semester">
       <div class="container">
         <div class="section-head section-head-row" data-reveal>
           <div>
-            <p class="kicker">First semester</p>
+            <p class="kicker"><span class="kicker-num">04 /</span> First semester</p>
             <h2>What I'm learning right now</h2>
             <p>Three courses, one foundation.</p>
           </div>
@@ -329,18 +321,17 @@
       <div class="container">
         <div class="contact-panel" data-reveal>
           <div class="contact-copy">
-            <p class="kicker">Get in touch</p>
-            <h2>Let's build something together.</h2>
+            <p class="kicker"><span class="kicker-num">05 /</span> Contact</p>
+            <h2>Let's build something<br><em>thoughtful</em> together.</h2>
             <p>
               Open to freelance design work, student collaborations, and conversations about design,
               sport, or generative AI. Drop a line and I'll get back to you.
             </p>
           </div>
           <div class="contact-actions">
-            <!-- TODO: replace with your real email address -->
             <a class="btn btn-primary" href="mailto:bhattaraigaurav342@gmail.com">
               Say hello
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M5 12h14M13 6l6 6-6 6"></path>
               </svg>
             </a>

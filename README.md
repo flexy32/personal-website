@@ -1,38 +1,36 @@
-# Gaurav Bhattarai — Personal Portfolio
+﻿# Gaurav Bhattarai — Personal Portfolio
 
-A small, dependency-free portfolio built with plain HTML, CSS and JavaScript.
-
-## Files
-
-| File | Purpose |
-| --- | --- |
-| `index.html` | All page content and structure |
-| `style.css` | Theme, layout, animations |
-| `script.js` | Mobile menu, theme toggle, scroll effects |
-| `favicon.svg` | Browser tab icon |
+A small, dependency-free personal portfolio built with plain HTML, CSS, and JavaScript.
 
 ## Run it
 
-Just open `index.html` in a browser. No build step or install needed.
+Open `index.html` in a browser. No build step or install is needed.
 
 For a local server (optional):
 
 ```bash
-# Python 3
 python -m http.server 8000
 ```
 
 Then visit `http://localhost:8000`.
 
-## Things to personalize
+## Files
 
-1. **Email** — `index.html` contains `bhattaraigaurav342@gmail.com` in two places inside the Contact section.
-2. **Links** — add GitHub, LinkedIn, Instagram or Dribbble links in the contact area if you want them.
-3. **Work / projects** — if you want a portfolio grid later, duplicate an `.interest-card` block and add image thumbnails.
-4. **Photo** — the hero uses a monogram "GB" card. To use a photo, swap the `.profile-monogram` element for an `<img>` inside `.profile-inner`.
+| File | Purpose |
+| --- | --- |
+| `index.html` | Page content and structure |
+| `style.css` | Theme, layout, and responsive styles |
+| `script.js` | Theme toggle, mobile menu, scroll effects |
+| `favicon.svg` | Browser tab icon |
 
-## Editing tips
+## Personalize
 
-- Colors live in `:root` at the top of `style.css` (dark theme) and under `[data-theme="light"]`.
-- Content sections are labelled with comments in `index.html` (`Hero`, `About`, `Education`, `Interests`, `First semester`, `Contact`).
-- The site respects `prefers-reduced-motion` and includes keyboard focus styles.
+- **Email** — update `bhattaraigaurav342@gmail.com` in the Contact section of `index.html`.
+- **Copy** — edit section text directly in `index.html` (Hero, About, Education, Interests, First semester, Contact).
+- **Colors & type** — adjust tokens at the top of `style.css` under `:root` (light theme) and `[data-theme="dark"]`.
+- **Links** — add social/profile links in the Contact or Footer area if you want them.
+
+## Notes
+
+- Light theme by default, with a dark-mode toggle (saved in `localStorage`).
+- Responsive, keyboard-friendly, and respects `prefers-reduced-motion`.
